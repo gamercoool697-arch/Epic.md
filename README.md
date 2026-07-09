@@ -1,4 +1,4 @@
-# Epic.md
+# Epic
 
 import random
 import time
